@@ -7,7 +7,7 @@ st.set_page_config(page_title="PrivaShield Local RAG", page_icon="🛡️", layo
 st.title("🛡️ PrivaShield: Local Compliance RAG")
 st.subheader("Privacy-First Document Analysis powered by Gemma & Ollama")
 
-# Sidebar for status and data preparation
+# Sidebar for status and data preparation.
 with st.sidebar:
     st.header("Pipeline Management")
     if st.button("🔄 Initialize/Refresh Vector DB"):
