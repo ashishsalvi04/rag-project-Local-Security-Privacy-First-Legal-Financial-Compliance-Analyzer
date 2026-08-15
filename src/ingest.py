@@ -31,7 +31,7 @@ def build_vector_database():
     print("Initializing embedding model (all-MiniLM-L6-v2)...")
     embeddings = HuggingFaceEmbeddings(model_name="all-MiniLM-L6-v2")
 
-    # 4. Create and persist Vector Store
+    # 4. Create and persist Vector Store Chroma DB
     print("Building ChromaDB vector store...")
     vector_store = Chroma.from_documents(
         documents=chunks, 
