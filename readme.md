@@ -32,7 +32,7 @@ You can execute the entire pipeline through the graphical dashboard:
 Bash
 streamlit run src/app.py
 Workflow Steps:
-When the UI opens, click the 🔄 Initialize/Refresh Vector DB button in the left sidebar. This fires up the ingestion pipeline, splits your PDFs into 1000-character chunks with a 200-character semantic overlap, builds the local vector embeddings, and initializes ChromaDB.
+When the UI opens, click the Initialize/Refresh Vector DB button in the left sidebar. This fires up the ingestion pipeline, splits your PDFs into 1000-character chunks with a 200-character semantic overlap, builds the local vector embeddings, and initializes ChromaDB.
 
 Type your compliance or risk evaluation query into the central prompt block.
 
